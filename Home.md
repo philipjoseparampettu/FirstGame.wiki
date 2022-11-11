@@ -9,5 +9,8 @@ To improve upon
 > > 1. Build 
 > > 1. Make it efficient 
 > Externalize property values 
-* See if doing a build actually compiles everything. 
+> >  See if doing a build actually compiles everything. 
+> 1. CICD
+> > 1. Add Unit testing
+> > 1. Let system run junits for every run change (via gradle)
 
